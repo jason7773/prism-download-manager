@@ -1,15 +1,15 @@
 {
   "extensionName": {
-    "message": "Prism 下載管理員"
+    "message": "Prism 下載管理工具"
   },
   "extensionDescription": {
-    "message": "將下載、影片和連結交給 Prism 下載管理員處理。"
+    "message": "將下載、影片和連結交給 Prism 下載管理工具處理。"
   },
   "extensionOptions": {
     "message": "Prism — 擴充功能選項"
   },
   "downloadManager": {
-    "message": "下載管理員"
+    "message": "下載管理工具"
   },
   "connected": {
     "message": "已連線"
